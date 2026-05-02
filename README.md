@@ -1,6 +1,6 @@
 # BÀI KIỂM TRA SỐ 2 – HỆ QUẢN TRỊ CSDL SQL SERVER
 
-**Họ và tên:** Nguyễn Anh Doan
+**Họ và tên:** Nguyễn Hữu Doan
 
 **Mã sinh viên:** K235480106008
 
